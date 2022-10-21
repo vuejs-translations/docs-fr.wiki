@@ -20,5 +20,6 @@
 | Composition API                      | Composition API                      |
 | Options API                          | Options API                          |
 | template                             | template                             |
+| build                                | build                                |
 |                                      |                                      |
 |                                      |                                      |
