@@ -21,7 +21,7 @@
 | Options API                          | Options API                          |
 | template                             | template                             |
 | build                                | build                                |
-|                                      |                                      |
+| loader                               | loader                               |
 |                                      |                                      |
 
 
