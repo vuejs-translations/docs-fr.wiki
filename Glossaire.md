@@ -9,7 +9,6 @@
 | 3rd party                            | tierce partie                        |
 | to mock                              | simuler                              |
 | bindings                             | liaisons                             |
-| lazy                                 | "paresseux"                          |
 | test runner                          | runner de test                       |
 | prop                                 | prop                                 |
 | slot                                 | slot                                 |
